@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Micheladas Hercules | Inicio</title>
+
+    <!-- Archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ====================================
+         ENCABEZADO PRINCIPAL
+    ===================================== -->
+    <header>
+
+        <div class="contenedor-header">
+
+            <!-- Logo -->
+            <div class="logo">
+                <img src="logo.jpg" alt="Logo Micheladas Hercules">
+            </div>
+
+            <!-- Nombre y eslogan -->
+            <div class="titulo-corporativo">
+
+                <h1>Micheladas Hercules</h1>
+
+                <p class="eslogan">
+                    ¡la conecte del barrio!
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- MENÚ -->
+        <nav>
+
+            <ul>
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="nosotros.html">Nosotros</a></li>
+
+                <li><a href="servicios.html">Menú</a></li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- CONTENIDO -->
+    <main>
+
+        <!-- Bienvenida -->
+        <section class="hero">
+
+            <h2>
+                Las micheladas más deliciosas de la ciudad
+            </h2>
+
+            <p>
+                En Micheladas La Plaza preparamos bebidas refrescantes,
+                botanas y combinaciones únicas con ingredientes de calidad
+                y el auténtico sabor mexicano que tanto disfrutas.
+            </p>
+
+            <img src="miches.jpg" alt="Micheladas La Plaza">
+
+        </section>
+
+        <!-- Tarjetas -->
+        <section class="informacion">
+
+            <article class="card">
+
+                <h3>🍺 Micheladas Especiales</h3>
+
+                <p>
+                    Disfruta nuestras micheladas preparadas con recetas
+                    únicas y sabores irresistibles.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>🔥 Botanas y Snacks</h3>
+
+                <p>
+                    Complementa tu bebida favorita con deliciosas botanas
+                    preparadas al momento.
+                </p>
+
+            </article>
+
+            <article class="card">
+
+                <h3>🎉 Ambiente Divertido</h3>
+
+                <p>
+                    El lugar ideal para disfrutar con amigos y pasar
+                    momentos inolvidables.
+                </p>
+
+            </article>
+
+        </section>
+
+        <!-- ====================================
+             INTEGRANTES
+        ===================================== -->
+        <section class="integrantes">
+
+            <h2>
+                Equipo del Proyecto
+            </h2>
+
+            <div class="contenedor-integrantes">
+
+                <div class="integrante">
+                    <p>LUZ CELESTE OLVERA SANDOVAL</p>
+                </div>
+
+                <div class="integrante">
+                    <p>PAOLA CASTAÑON RAMIREZ</p>
+                </div>
+
+                <div class="integrante">
+                    <p>HERNANDEZ BASTIAN SOFIA</p>
+                </div>
+
+                <div class="integrante">
+                    <p>XIMENA MICHELLE ZAPATA SANCHEZ</p>
+                </div>
+
+                <div class="integrante">
+                    <p>JIMENEZ GUTIERREZ FATIMA</p>
+                </div>
+
+                <div class="integrante">
+                    <p>ALAN DOLORES GUERRERO YAÑEZ</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Micheladas Hercules | Todos los derechos reservados.
+        </p>
+
+    </footer>
+
+    <!-- SCRIPT NAVBAR -->
+    <script>
+
+        let lastScroll = 0;
+        const header = document.querySelector("header");
+
+        window.addEventListener("scroll", () => {
+
+            const currentScroll = window.pageYOffset;
+
+            /* Ocultar navbar */
+            if(currentScroll > lastScroll && currentScroll > 120){
+
+                header.classList.add("header-hidden");
+
+            }
+
+            /* Mostrar navbar */
+            else{
+
+                header.classList.remove("header-hidden");
+
+            }
+
+            lastScroll = currentScroll;
+
+        });
+
+    </script>
+
+</body>
+
+</html>
